@@ -4,6 +4,10 @@ Use a Mac without a keyboard or mouse. Eye Control follows your eyes and face th
 
 It's an experiment, built and tuned on one MacBook Pro with one person. It works, but [it isn't precise yet](#how-accurate-is-it).
 
+![A mail app with a teal box around one message, inside a larger gray area. A yellow dot shows where the eyes are looking.](docs/highlight.png)
+
+The yellow dot is where you're looking, and the teal box is what a squint would click. The lines show where a chin push could move it.
+
 ## Controls
 
 | Do this | To |
@@ -16,6 +20,12 @@ It's an experiment, built and tuned on one MacBook Pro with one person. It works
 | Tilt your head left or right | Go back or forward, or close the enlarged view |
 | Close your eyes until the first sound (1.5 s) | Start or stop |
 | Close your eyes until the second sound (4 s) | Calibrate |
+
+When your eyes rest, the enlarged view opens over that part of the screen:
+
+![The same mail app, darkened, with an enlarged view on top. In it, the Reply all button has a teal box around it.](docs/enlarged.png)
+
+*The screenshots show the app's own drawing and calibration screens, with simulated eyes and a made-up mail app.*
 
 ## Getting started
 
@@ -45,6 +55,10 @@ You need a Mac with a webcam, [uv](https://docs.astral.sh/uv/) and [Node.js](htt
    Restart the engine after changing these.
 
 4. Close your eyes until you hear a sound, then open them to calibrate. It takes about three minutes and teaches the app your gaze, squint and chin movements. Sit the way you normally do.
+
+   | Look at each dot | Push your chin the way the arrow points |
+   |---|---|
+   | ![A dark screen with a yellow dot near the top left corner](docs/calibrate-gaze.png) | ![A dark screen with an up arrow, the words Chin Up, and a yellow dot in the middle](docs/calibrate-chin.png) |
 
 ### Options
 
