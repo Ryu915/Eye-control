@@ -1,0 +1,19 @@
+[project]
+name = "eye-control-engine"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "mediapipe>=1.5.0",
+    "numpy>=2.6.0",
+    "pyobjc-framework-applicationservices>=13.1",
+    "pyobjc-framework-avfoundation>=13.1",
+    "pyobjc-framework-cocoa>=13.1",
+    "pyobjc-framework-quartz>=13.1",
+    "pyobjc-framework-webkit>=13.1",
+    "websockets>=17.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
